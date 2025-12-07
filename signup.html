@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="js/bootstrap.bundle.js"></script>
+</head>
+<body>
+    <!-- outer -->
+<div class="container-fluid">
+<!-- headline start -->
+<div class="row bg-warning py-2 bg-warning">
+ <div class="col-sm-3 fs-5 mt-3"><i class="fa-solid fa-phone fa-fade"></i> Call us: +91 1111111111</div>
+ <div class="col-sm-3 fs-5 mt-3"><i class="fa-solid fa-envelope-circle-check fa-beat-fade"></i> Mail us: email@gmail.com</div>
+ <div class="col-sm-6 text-end icon ">
+<!-- social media icon -->
+ <ul>
+  <li><a href="https://www.facebook.com/?paipv=0&eav=AfbMoEygLCYgROSWuoeendqwe9MBGRl0FCV4vSUBZg__68b8KvshL79t9pMnLcytlLs&_rdr"><i class="fa-brands fa-facebook mt-3 fs-5"></i></a></li>
+  <li><a href="https://www.instagram.com/"><i class="fa-brands fa-square-instagram fs-5"></i></a></li>
+  <li><a href="#"><i class="fa-brands fa-twitter fs-5"></i></a></li>
+  <li><a href="#"><i class="fa-solid fa-g fs-5"></i></a></li>
+ </ul>
+ </div>
+</div>
+<!-- headline end -->
+<!-- nav start-->
+<div class="row">
+    <div class="col-sm-12 p-0">
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+              <a href="#"><img src="images/icon.jpg" alt="" style="height: 60px; width: 60px;"></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse nav" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a  class="px-4 py-3" href="index.html">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="px-4 py-3" href="about.html">About Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="px-4 py-3"  href="contact.html">Contact Us</a>
+                  </li>
+                  <li class="nav-item">
+                    <a  class="px-4 py-3" href="login.html">Sign in</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="px-4 py-3" href="signup.html">Sign up</a>
+                  </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                  <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                  <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+              </div>
+            </div>
+          </nav>
+    </div>
+</div>
+ <!--nav close  -->
+ <!-- signup start -->
+  <div class="row mt-3 mb-3 bg-warning" >
+    <div class="col-sm-5 bg-warning mx-auto shadow">
+      <form action="">
+                
+        <div class="row fs-5 ">
+          <h1 class="fw-bold text-center mt-5">Sign Up</h1>
+            <div class="col-md-6 mt-5">
+                <label for="firstname" class="form-label">First Name</label>
+                <input type="text" class="form-control py-2" id="firstname">
+              </div>
+              <div class="col-md-6 mt-5">
+                <label for="lastname" class="form-label">Last Name</label>
+                <input type="text" class="form-control py-2" id="lastname">
+              </div>
+            <div class="col-md-6 mt-4">
+                <label for="inputCity" class="form-label">City</label>
+                <input type="text" class="form-control py-2" id="inputCity">
+              </div>
+              <div class="col-md-4 mt-4">
+                <label for="inputState" class="form-label">State</label>
+                <select id="inputState" class="form-select">
+                  <option selected>Choose...</option>
+                  <option>...</option>
+                </select>
+              </div>
+              <div class="col-md-2 mt-4">
+                <label for="inputZip" class="form-label">Zip</label>
+                <input type="text" class="form-control py-2" id="inputZip">
+              </div>
+              <div class="col-md-6 mt-4">
+                <label for="inputEmail4" class="form-label">Email</label>
+                <input type="email" class="form-control py-2" id="inputEmail4">
+              </div>
+              <div class="col-md-6 mt-4">
+                <label for="phone" class="form-label">Phone</label>
+                <input type="number" class="form-control py-2" id="phone">
+              </div>
+        
+              <div class="col-12 mt-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="gridCheck">
+                  <label class="form-check-label" for="gridCheck">
+                    I aggree to the <a href="#">Terms and Conditions</a>
+                  </label>
+                </div>
+              </div>
+              <div class="col-12 mt-4 text-center mb-5">
+                <button type="submit" class="btn btn-primary py-3 px-5 fs-5">Sign up with OTP</button>
+              </div>
+          </div>
+        
+      </form>
+    </div>
+  </div>
+  <!-- signup end -->
+<!-- footer start -->
+ <div class="row bg-dark footer mt-3">
+    <div class="col-sm-12 text-center text-light">
+      <img src="images/iconpng.png" alt="" style="height:125px; width:125px;" class="mt-4">
+      <h4>About Us</h4>
+      <p>lorem ipsum dolor,sit amet consector elit, Aperion hurum inventor sunt anini<br/>presentium totam, cupiditate reprehenderit modi repliat vewro. Reum<br/>sed obcacate earm non vitae  culpa, nihil voluptatrea </p>
+      <p>&copy; copyright 2024-2025 all right reserved, designed and devloped by<i class="text-warning"> Softro India Computer Technologies (p) ltd.</i></p>
+    </div>
+ </div>
+ <!-- footer end -->
+</div>
+<!-- outer end -->
+</body>
+</html>
